@@ -478,27 +478,48 @@ section.s.alt{padding:110px 48px}
 
 body{padding-top:92px!important}.nv{opacity:1;transform:none;animation:none}
 </style><link rel="alternate" hreflang="fr" href="https://hugomottin.com/film12.html"><link rel="alternate" hreflang="en" href="https://hugomottin.com/en/film12.html"><link rel="alternate" hreflang="x-default" href="https://hugomottin.com/film12.html"><style id="hm-lang-css">
-.nv-lang{pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:.14em;font-weight:600;text-transform:uppercase;padding:9px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.28);color:inherit;white-space:nowrap;transition:background .25s,border-color .25s}
-.nv-lang:hover{background:rgba(255,255,255,.12)}
-.nv.sc .nv-lang{border-color:rgba(0,0,0,.18)}
-.nv.sc .nv-lang:hover{background:rgba(0,0,0,.06)}
 .nv-r{display:flex;align-items:center;gap:10px;pointer-events:auto}
-@media(max-width:900px){.nv-lang{padding:8px 11px}.nv-r{gap:6px;margin-left:auto}}
-.lg-ov{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(8,8,8,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);opacity:0;transition:opacity .45s ease;font-family:Inter,system-ui,-apple-system,sans-serif}
+.nv-lang{pointer-events:auto;display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.14em;font-weight:600;padding:7px 13px 7px 7px;border-radius:999px;border:1px solid rgba(255,255,255,.28);color:inherit;white-space:nowrap;transition:background .25s,border-color .25s,transform .25s}
+.nv-lang:hover{background:rgba(255,255,255,.12);transform:translateY(-1px)}
+.nv.sc .nv-lang{border-color:rgba(0,0,0,.16)}
+.nv.sc .nv-lang:hover{background:rgba(0,0,0,.05)}
+.nv-flag{width:22px;height:22px;border-radius:50%;overflow:hidden;display:block;flex:none;box-shadow:0 0 0 1px rgba(255,255,255,.35)}
+.nv.sc .nv-flag{box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+.nv-flag svg,.lg-flag svg{width:100%;height:100%;display:block}
+@media(max-width:900px){.nv-r{gap:6px;margin-left:auto}.nv-lang{padding:6px 11px 6px 6px}.nv-flag{width:20px;height:20px}}
+.lg-ov{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(6,6,6,.55);-webkit-backdrop-filter:blur(14px) saturate(.8);backdrop-filter:blur(14px) saturate(.8);opacity:0;transition:opacity .5s ease;font-family:Inter,system-ui,-apple-system,sans-serif}
 .lg-ov.on{opacity:1}
-.lg-card{width:100%;max-width:400px;background:#111;color:#f2f2f2;border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:34px 30px 28px;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.5);transform:translateY(14px) scale(.98);transition:transform .55s cubic-bezier(.2,.8,.2,1)}
-.lg-ov.on .lg-card{transform:none}
-.lg-brand{font-size:11px;font-weight:800;letter-spacing:.22em;color:#8a8a8a;margin-bottom:18px}
-.lg-t{font-size:20px;font-weight:600;line-height:1.3;margin:0}
-.lg-s{font-size:14px;color:#8f8f8f;margin:6px 0 26px}
-.lg-b{display:flex;gap:10px}
-.lg-b button{flex:1;cursor:pointer;font:inherit;font-size:13px;font-weight:600;letter-spacing:.06em;padding:14px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:transparent;color:#f2f2f2;transition:background .25s,color .25s,border-color .25s}
-.lg-b button:hover{border-color:rgba(255,255,255,.5)}
-.lg-b button.pref{background:#f2f2f2;color:#0d0d0d;border-color:#f2f2f2}
+.lg-card{position:relative;width:100%;max-width:430px;background:#0f0f0f;color:#f2f2f2;border:1px solid rgba(255,255,255,.09);border-radius:26px;overflow:hidden;box-shadow:0 40px 120px rgba(0,0,0,.6);transform:translateY(24px) scale(.97);opacity:0;transition:transform .8s cubic-bezier(.16,1,.3,1),opacity .6s ease}
+.lg-ov.on .lg-card{transform:none;opacity:1}
+.lg-hero{position:relative;height:170px;overflow:hidden}
+.lg-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 2.4s cubic-bezier(.16,1,.3,1);filter:saturate(.9)}
+.lg-ov.on .lg-hero img{transform:scale(1)}
+.lg-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,15,15,.05) 0%,rgba(15,15,15,.35) 50%,#0f0f0f 100%)}
+.lg-id{position:absolute;left:28px;bottom:16px;z-index:1}
+.lg-brand{font-size:12px;font-weight:800;letter-spacing:.24em}
+.lg-role{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-top:5px}
+.lg-body{padding:18px 28px 28px}
+.lg-t{font-size:24px;font-weight:700;letter-spacing:-.02em;line-height:1.2;margin:0}
+.lg-s{font-size:14px;color:#8a8a8a;margin:6px 0 22px}
+.lg-b{display:flex;flex-direction:column;gap:10px}
+.lg-b button{display:flex;align-items:center;gap:14px;width:100%;text-align:left;cursor:pointer;font:inherit;color:#f2f2f2;padding:13px 16px 13px 13px;border-radius:16px;border:1px solid rgba(255,255,255,.1);background:#171717;opacity:0;transform:translateY(10px);transition:background .25s,border-color .25s,transform .5s cubic-bezier(.16,1,.3,1),opacity .5s}
+.lg-ov.on .lg-b button{opacity:1;transform:none}
+.lg-ov.on .lg-b button:nth-child(1){transition-delay:0s,0s,.25s,.25s}
+.lg-ov.on .lg-b button:nth-child(2){transition-delay:0s,0s,.35s,.35s}
+.lg-b button:hover{background:#1f1f1f;border-color:rgba(255,255,255,.28)}
+.lg-b button.pref{border-color:rgba(255,255,255,.45)}
+.lg-flag{width:36px;height:36px;border-radius:50%;overflow:hidden;flex:none;box-shadow:0 0 0 1px rgba(255,255,255,.18)}
+.lg-n{flex:1;display:flex;flex-direction:column;gap:2px}
+.lg-n b{font-size:15px;font-weight:600}
+.lg-n small{font-size:12px;color:#7d7d7d}
+.lg-ar{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;color:#0d0d0d;background:#f2f2f2;transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.lg-b button:not(.pref) .lg-ar{background:transparent;color:#f2f2f2;border:1px solid rgba(255,255,255,.2)}
+.lg-b button:hover .lg-ar{transform:translateX(3px)}
+@media(max-width:420px){.lg-hero{height:140px}.lg-body{padding:16px 20px 22px}.lg-id{left:20px}.lg-t{font-size:21px}.lg-role{font-size:9.5px;letter-spacing:.1em}}
 </style></head>
 <body>
 
-<div class="nv sc" role="banner"><div class="nv-in"><a href="/" class="nv-brand">HUGO MOTTIN</a><div class="nv-links" role="navigation"><a href="/#cas">Réalisations</a><a href="/#works">Toutes les vidéos</a><a href="/#services">Services</a><a href="/about.html">À propos</a><a href="/blog.html">Blog</a></div><div class="nv-r"><a class="nv-lang" href="/en/film12.html" hreflang="en" lang="en" data-lang="en" aria-label="English version">EN</a><a class="nv-cta" href="/contact.html">Me contacter <i></i></a></div><button class="nv-burger" aria-label="Menu" onclick="this.closest('.nv').classList.toggle('open')"><span></span><span></span></button></div></div>
+<div class="nv sc" role="banner"><div class="nv-in"><a href="/" class="nv-brand">HUGO MOTTIN</a><div class="nv-links" role="navigation"><a href="/#cas">Réalisations</a><a href="/#works">Toutes les vidéos</a><a href="/#services">Services</a><a href="/about.html">À propos</a><a href="/blog.html">Blog</a></div><div class="nv-r"><a class="nv-lang" href="/en/film12.html" hreflang="en" lang="en" data-lang="en" aria-label="English version"><span class="nv-flag"><svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="60" height="30" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="2.4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg></span><span>EN</span></a><a class="nv-cta" href="/contact.html">Me contacter <i></i></a></div><button class="nv-burger" aria-label="Menu" onclick="this.closest('.nv').classList.toggle('open')"><span></span><span></span></button></div></div>
 
 <main>
   <a href="/#works" class="back-link">&larr; Retour aux vidéos</a>
@@ -532,9 +553,10 @@ d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest(
 var s=get();
 if(s){var ext=!d.referrer||d.referrer.indexOf(location.host)<0;if(s!==L&&ext)go(s);return}
 var nav=(navigator.language||'fr').slice(0,2).toLowerCase(),pref=nav==='fr'?'fr':'en';
+var FR='<svg viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg>',EN='<svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="60" height="30" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="2.4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg>';
 function build(){
  var ov=d.createElement('div');ov.className='lg-ov';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.setAttribute('aria-label','Langue / Language');
- ov.innerHTML='<div class="lg-card"><div class="lg-brand">HUGO MOTTIN</div><p class="lg-t">Choisissez votre langue</p><p class="lg-s">Choose your language</p><div class="lg-b"><button data-l="fr">Fran\u00e7ais</button><button data-l="en">English</button></div></div>';
+ ov.innerHTML='<div class="lg-card"><div class="lg-hero"><img src="/media/hero-giulia-1280.jpg" alt=""><div class="lg-id"><div class="lg-brand">HUGO MOTTIN</div><div class="lg-role">Vid\u00e9aste automobile \u00b7 Automotive filmmaker</div></div></div><div class="lg-body"><p class="lg-t">Choisissez votre langue</p><p class="lg-s">Choose your language</p><div class="lg-b"><button data-l="fr"><span class="lg-flag">'+FR+'</span><span class="lg-n"><b>Fran\u00e7ais</b><small>Version fran\u00e7aise</small></span><span class="lg-ar">\u2192</span></button><button data-l="en"><span class="lg-flag">'+EN+'</span><span class="lg-n"><b>English</b><small>English version</small></span><span class="lg-ar">\u2192</span></button></div></div></div>';
  ov.querySelector('[data-l="'+pref+'"]').classList.add('pref');
  d.body.appendChild(ov);requestAnimationFrame(function(){requestAnimationFrame(function(){ov.classList.add('on')})});
  function close(){ov.classList.remove('on');setTimeout(function(){ov.remove()},450)}
