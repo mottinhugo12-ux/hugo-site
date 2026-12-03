@@ -28,3 +28,9 @@
 - [Où filmer une voiture autour de Paris](https://hugomottin.com/blog-lieux-tournage-voiture-paris.html)
 - [Le drone en vidéo automobile](https://hugomottin.com/blog-drone-video-automobile.html)
 - [Instagram pour un garage automobile](https://hugomottin.com/blog-instagram-garage-automobile.html)
+
+## English version
+- [Home (English)](https://hugomottin.com/en/)
+- [About (English)](https://hugomottin.com/en/about.html)
+- [Contact (English)](https://hugomottin.com/en/contact.html)
+- [Blog (English)](https://hugomottin.com/en/blog.html)
